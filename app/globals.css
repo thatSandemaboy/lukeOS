@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-sky: #87CEEB;
+  --color-grass: #90EE90;
+  --color-sun: #FFD700;
+  --color-cloud: #FFFFFF;
+  --color-rain: #4682B4;
+  --color-snow: #F0F8FF;
+  --color-primary: #4A90E2;
+  --color-secondary: #FF6B9D;
+  --color-accent: #FFC107;
+  --color-window-bg: #FFFFFF;
+  --color-taskbar: #2C3E50;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', cursive, sans-serif;
+}
+
+body {
+  background: var(--color-sky);
+  user-select: none;
+}
+
+/* Smooth transitions for kid-friendly interactions */
+button, .icon, .window {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover, .icon:hover {
+  transform: scale(1.05);
+}
+
+button:active, .icon:active {
+  transform: scale(0.95);
+}
+
+/* Custom scrollbar for windows */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Weather effects animations */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.9;
+  }
+}
+
+.sun-pulse {
+  animation: pulse 3s ease-in-out infinite;
+}
+
