@@ -2,6 +2,14 @@
 
 A playful, colorful web-based desktop environment designed for children. This interactive OS-like interface mimics a real operating system with draggable windows, a taskbar, desktop icons, and built-in apps.
 
+## Why This Exists
+
+LukeOS is a small product experiment around making computing feel approachable for a child: familiar desktop metaphors, large playful controls, built-in creative tools, and a lightweight app model that can grow over time.
+
+## Portfolio Note
+
+This repo is useful as a product/full-stack range signal. It shows interaction design, stateful UI, window management, and a personal product premise rather than a generic dashboard.
+
 ## Features
 
 ### Core Desktop Environment
